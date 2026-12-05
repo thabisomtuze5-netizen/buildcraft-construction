@@ -1,0 +1,1472 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101d2b">
+<title>BuildCraft Construction | Building Excellence</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy:#101d2b;
+    --navy2:#172b3e;
+    --gold:#e9a52b;
+    --gold-light:#ffc65c;
+    --cream:#f7f5f0;
+    --white:#fff;
+    --text:#293746;
+    --muted:#77818b;
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body {
+    font-family:'DM Sans',sans-serif;
+    background:white;
+    color:var(--text);
+    line-height:1.7;
+    overflow-x:hidden;
+}
+
+img {
+    max-width:100%;
+    display:block;
+}
+
+a {text-decoration:none}
+button,input,select,textarea {font:inherit}
+
+.container {
+    width:88%;
+    max-width:1250px;
+    margin:auto;
+}
+
+.gold {color:var(--gold)}
+
+.eyebrow {
+    color:var(--gold);
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:4px;
+    text-transform:uppercase;
+}
+
+.section-heading {
+    text-align:center;
+    margin-bottom:55px;
+}
+
+.section-heading h2 {
+    font-family:'Playfair Display',serif;
+    font-size:clamp(32px,4vw,46px);
+    color:var(--navy);
+    line-height:1.2;
+    margin:12px 0;
+}
+
+.section-heading p {
+    color:var(--muted);
+    max-width:600px;
+    margin:auto;
+}
+
+.btn {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    padding:15px 25px;
+    background:var(--gold);
+    color:var(--navy);
+    border:1px solid var(--gold);
+    font-weight:800;
+    font-size:13px;
+    border-radius:3px;
+    cursor:pointer;
+    transition:.35s;
+}
+
+.btn:hover {
+    background:var(--gold-light);
+    transform:translateY(-4px);
+    box-shadow:0 12px 25px #e9a52b35;
+}
+
+.btn-outline {
+    background:transparent;
+    color:white;
+    border-color:#ffffff9c;
+}
+
+.btn-outline:hover {
+    background:white;
+    color:var(--navy);
+}
+
+/* HEADER */
+
+header {
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#101d2bf5;
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid #ffffff15;
+}
+
+.navbar {
+    width:88%;
+    max-width:1350px;
+    margin:auto;
+    height:82px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo {
+    color:white;
+    font-size:24px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+.logo span,.footer-logo span {color:var(--gold)}
+
+.logo small {
+    display:block;
+    color:#b7c2cc;
+    font-size:9px;
+    letter-spacing:4px;
+    font-weight:500;
+    margin-top:-5px;
+}
+
+nav {
+    display:flex;
+    align-items:center;
+    gap:28px;
+}
+
+nav a {
+    color:#e0e6eb;
+    font-size:13px;
+    font-weight:700;
+    transition:.3s;
+}
+
+nav a:hover {color:var(--gold)}
+
+nav .nav-quote {
+    background:var(--gold);
+    color:var(--navy);
+    padding:11px 17px;
+    border-radius:3px;
+}
+
+.menu-btn {
+    display:none;
+    color:white;
+    background:none;
+    border:0;
+    font-size:30px;
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height:690px;
+    position:relative;
+    display:flex;
+    align-items:center;
+    color:white;
+    overflow:hidden;
+    background:
+    linear-gradient(90deg,#101d2bf5 0%,#101d2bd9 48%,#101d2b35 100%),
+    url("https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=2000&q=90") center/cover;
+}
+
+.hero::before {
+    content:"";
+    position:absolute;
+    inset:0;
+    opacity:.13;
+    background-image:
+    linear-gradient(#ffffff22 1px,transparent 1px),
+    linear-gradient(90deg,#ffffff22 1px,transparent 1px);
+    background-size:55px 55px;
+    animation:blueprint 25s linear infinite;
+    pointer-events:none;
+}
+
+@keyframes blueprint {
+    to {background-position:55px 55px}
+}
+
+.hero-content {
+    position:relative;
+    z-index:2;
+    width:84%;
+    max-width:1250px;
+    margin:auto;
+    padding:90px 0;
+}
+
+.hero-label {
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    color:var(--gold-light);
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:3px;
+    margin-bottom:20px;
+}
+
+.hero-label::before {
+    content:"";
+    width:35px;
+    height:2px;
+    background:var(--gold);
+}
+
+.hero h1 {
+    font-family:'Playfair Display',serif;
+    font-size:clamp(45px,7vw,78px);
+    line-height:1.08;
+    max-width:760px;
+    margin-bottom:25px;
+}
+
+.hero h1 span {color:var(--gold)}
+
+.hero p {
+    max-width:570px;
+    color:#d2dbe2;
+    font-size:16px;
+    margin-bottom:33px;
+}
+
+.hero-buttons {
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+.hero-note {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    margin-top:60px;
+    color:#cbd4dd;
+    font-size:12px;
+    letter-spacing:1px;
+}
+
+.hero-note strong {
+    color:var(--gold);
+    font-size:19px;
+}
+
+/* MOVING STRIP */
+
+.moving-strip {
+    background:var(--gold);
+    color:var(--navy);
+    overflow:hidden;
+    white-space:nowrap;
+    padding:16px 0;
+}
+
+.strip-track {
+    display:flex;
+    width:max-content;
+    animation:stripMove 28s linear infinite;
+}
+
+.strip-track span {
+    padding:0 35px;
+    font-size:12px;
+    font-weight:900;
+    letter-spacing:2px;
+}
+
+@keyframes stripMove {
+    to {transform:translateX(-50%)}
+}
+
+/* STATS */
+
+.stats {
+    background:var(--cream);
+    padding:50px 8%;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    text-align:center;
+    gap:20px;
+}
+
+.stat {
+    padding:15px;
+    border-right:1px solid #dcd8d0;
+}
+
+.stat:last-child {border:none}
+
+.stat h2 {
+    font-family:'Playfair Display',serif;
+    color:var(--navy);
+    font-size:38px;
+}
+
+.stat p {
+    color:var(--muted);
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+/* SERVICES */
+
+.services {
+    padding:105px 0;
+    background:white;
+}
+
+.service-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+
+.service-card {
+    background:var(--cream);
+    border:1px solid #eeeae2;
+    overflow:hidden;
+    transition:.4s;
+    position:relative;
+}
+
+.service-card:hover {
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px #101d2b18;
+    border-bottom:3px solid var(--gold);
+}
+
+.service-photo {
+    height:215px;
+    overflow:hidden;
+    position:relative;
+}
+
+.service-photo img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform .8s;
+}
+
+.service-card:hover .service-photo img {
+    transform:scale(1.1);
+}
+
+.service-photo::after {
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(transparent 60%,#101d2b55);
+    pointer-events:none;
+}
+
+.service-info {
+    padding:26px 25px 30px;
+}
+
+.service-info h3 {
+    color:var(--navy);
+    font-size:19px;
+    margin-bottom:10px;
+}
+
+.service-info p {
+    color:var(--muted);
+    font-size:14px;
+}
+
+.service-line {
+    width:42px;
+    height:3px;
+    background:var(--gold);
+    margin-bottom:15px;
+    transition:.4s;
+}
+
+.service-card:hover .service-line {width:75px}
+
+/* ABOUT */
+
+.about {
+    background:var(--navy);
+    color:white;
+    padding:105px 0;
+}
+
+.about-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    align-items:center;
+    gap:70px;
+}
+
+.about-image {
+    position:relative;
+}
+
+.about-image img {
+    width:100%;
+    height:490px;
+    object-fit:cover;
+    border-radius:4px;
+    position:relative;
+    z-index:1;
+}
+
+.about-image::after {
+    content:"";
+    position:absolute;
+    inset:18px -18px -18px 18px;
+    border:2px solid var(--gold);
+    pointer-events:none;
+}
+
+.about-content {
+    position:relative;
+    z-index:2;
+}
+
+.about-content h2 {
+    font-family:'Playfair Display',serif;
+    font-size:clamp(34px,4vw,47px);
+    line-height:1.2;
+    margin:15px 0 22px;
+}
+
+.about-content>p {
+    color:#c3ced8;
+    font-size:14px;
+    margin-bottom:17px;
+}
+
+.about-points {
+    margin:25px 0 30px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:13px;
+}
+
+.about-points div {
+    color:#e3e9ef;
+    font-size:13px;
+    font-weight:700;
+}
+
+.about-points span {
+    color:var(--gold);
+    margin-right:7px;
+}
+
+/* PROJECTS */
+
+.projects {
+    padding:105px 0;
+    background:var(--cream);
+}
+
+.project-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+}
+
+.project-card {
+    background:white;
+    overflow:hidden;
+    box-shadow:0 8px 30px #101d2b0c;
+    transition:.4s;
+}
+
+.project-card:hover {
+    transform:translateY(-9px);
+    box-shadow:0 18px 40px #101d2b20;
+}
+
+.project-image {
+    height:260px;
+    overflow:hidden;
+    position:relative;
+}
+
+.project-image img {
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform .8s;
+}
+
+.project-card:hover img {transform:scale(1.1)}
+
+.project-tag {
+    position:absolute;
+    bottom:15px;
+    left:15px;
+    background:var(--gold);
+    color:var(--navy);
+    padding:6px 12px;
+    font-size:10px;
+    font-weight:900;
+    letter-spacing:1px;
+}
+
+.project-info {padding:24px}
+
+.project-info h3 {
+    color:var(--navy);
+    font-size:19px;
+    margin-bottom:7px;
+}
+
+.project-info p {
+    color:var(--muted);
+    font-size:13px;
+}
+
+/* WHY US */
+
+.why-us {
+    padding:100px 0;
+    background:
+    linear-gradient(#101d2bf2,#101d2bf2),
+    url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1600&q=85") center/cover;
+    color:white;
+}
+
+.why-us .section-heading h2 {color:white}
+.why-us .section-heading p {color:#c5ced6}
+
+.why-grid {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+
+.why-item {
+    padding:32px 25px;
+    background:#ffffff0d;
+    border:1px solid #ffffff25;
+    transition:.35s;
+}
+
+.why-item:hover {
+    background:#ffffff17;
+    transform:translateY(-8px);
+    border-color:var(--gold);
+}
+
+.why-number {
+    color:var(--gold);
+    font-family:'Playfair Display',serif;
+    font-size:35px;
+    margin-bottom:12px;
+}
+
+.why-item h3 {
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+.why-item p {
+    color:#c4ced7;
+    font-size:13px;
+}
+
+/* QUOTE FORM */
+
+.quote {
+    padding:105px 0;
+    background:white;
+}
+
+.quote-container {
+    max-width:820px;
+    margin:auto;
+    background:var(--cream);
+    padding:40px;
+    border:1px solid #eeeae2;
+}
+
+form {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.form-group {
+    display:flex;
+    flex-direction:column;
+}
+
+.full {grid-column:1/-1}
+
+label {
+    font-size:13px;
+    color:var(--navy);
+    font-weight:800;
+    margin-bottom:8px;
+}
+
+input,select,textarea {
+    width:100%;
+    padding:14px;
+    border:1px solid #d9dedf;
+    border-radius:3px;
+    background:white;
+    color:var(--text);
+    outline:none;
+    transition:.3s;
+}
+
+input:focus,select:focus,textarea:focus {
+    border-color:var(--gold);
+    box-shadow:0 0 0 3px #e9a52b20;
+}
+
+textarea {
+    min-height:130px;
+    resize:vertical;
+}
+
+form button {
+    width:100%;
+    font-size:14px;
+}
+
+/* CONTACT */
+
+.contact {
+    padding:80px 8%;
+    background:var(--gold);
+    text-align:center;
+}
+
+.contact h2 {
+    font-family:'Playfair Display',serif;
+    font-size:clamp(32px,5vw,48px);
+    color:var(--navy);
+    margin-bottom:12px;
+}
+
+.contact p {
+    color:#263342;
+    margin:7px 0;
+}
+
+.contact .btn {
+    background:var(--navy);
+    border-color:var(--navy);
+    color:white;
+    margin-top:15px;
+}
+
+.contact .btn:hover {background:var(--navy2)}
+
+.contact .contact-phone {
+    font-weight:800;
+    font-size:18px;
+}
+
+/* FOOTER */
+
+footer {
+    background:#091521;
+    color:#aeb9c4;
+    text-align:center;
+    padding:35px 15px;
+    font-size:12px;
+}
+
+.footer-logo {
+    color:white;
+    font-size:22px;
+    font-weight:900;
+    margin-bottom:8px;
+}
+
+footer p {margin:5px}
+
+/* FLOATING WHATSAPP */
+
+.whatsapp-float {
+    position:fixed;
+    right:20px;
+    bottom:22px;
+    z-index:999;
+    background:#25D366;
+    color:white;
+    padding:13px 19px;
+    border-radius:50px;
+    font-weight:800;
+    font-size:13px;
+    box-shadow:0 8px 25px #0003;
+    transition:.3s;
+}
+
+.whatsapp-float:hover {
+    transform:translateY(-5px);
+    box-shadow:0 12px 30px #0004;
+}
+
+/* REVEAL ANIMATIONS */
+
+.reveal {
+    opacity:0;
+    transform:translateY(35px);
+    transition:opacity .8s ease,transform .8s ease;
+}
+
+.reveal.show {
+    opacity:1;
+    transform:translateY(0);
+}
+
+.reveal-left {
+    opacity:0;
+    transform:translateX(-40px);
+    transition:.8s;
+}
+
+.reveal-left.show {
+    opacity:1;
+    transform:translateX(0);
+}
+
+.reveal-right {
+    opacity:0;
+    transform:translateX(40px);
+    transition:.8s;
+}
+
+.reveal-right.show {
+    opacity:1;
+    transform:translateX(0);
+}
+
+/* MOBILE */
+
+@media(max-width:850px) {
+    .navbar {height:72px}
+
+    .menu-btn {display:block}
+
+    nav {
+        display:none;
+        position:absolute;
+        top:72px;
+        left:0;
+        width:100%;
+        padding:25px 7%;
+        background:var(--navy);
+        flex-direction:column;
+        align-items:flex-start;
+        gap:20px;
+        border-top:1px solid #ffffff20;
+    }
+
+    nav.active {
+        display:flex;
+        animation:menuDrop .3s ease;
+    }
+
+    @keyframes menuDrop {
+        from {opacity:0;transform:translateY(-10px)}
+        to {opacity:1;transform:translateY(0)}
+    }
+
+    .hero {
+        min-height:620px;
+        background-position:60% center;
+    }
+
+    .hero-content,.container {width:88%}
+
+    .stats {
+        padding:35px 5%;
+        grid-template-columns:1fr 1fr;
+    }
+
+    .stat:nth-child(2) {border-right:none}
+
+    .service-grid,.project-grid,.why-grid {
+        grid-template-columns:1fr 1fr;
+    }
+
+    .about-grid {
+        grid-template-columns:1fr;
+        gap:55px;
+    }
+
+    .about-image img {height:360px}
+
+    .about-image::after {inset:12px -10px -12px 10px}
+}
+
+@media(max-width:550px) {
+    .logo {font-size:21px}
+
+    .hero {min-height:600px}
+
+    .hero h1 {font-size:44px}
+
+    .hero p {font-size:14px}
+
+    .hero-note {
+        margin-top:40px;
+        font-size:10px;
+    }
+
+    .hero-buttons {
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .hero-buttons .btn {width:100%}
+
+    .stats {gap:8px}
+
+    .stat {
+        border-right:none;
+        border-bottom:1px solid #dcd8d0;
+    }
+
+    .stat h2 {font-size:30px}
+
+    .service-grid,.project-grid,.why-grid {
+        grid-template-columns:1fr;
+    }
+
+    .service-photo {height:225px}
+
+    .about-points {grid-template-columns:1fr}
+
+    .quote-container {padding:23px 17px}
+
+    form {grid-template-columns:1fr}
+
+    .full {grid-column:auto}
+
+    .section-heading {margin-bottom:35px}
+
+    .services,.projects,.why-us,.quote,.about {
+        padding:75px 0;
+    }
+
+    .whatsapp-float {
+        right:12px;
+        bottom:15px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *,*::before,*::after {
+        animation-duration:.01ms!important;
+        animation-iteration-count:1!important;
+        scroll-behavior:auto!important;
+        transition-duration:.01ms!important;
+    }
+
+    .reveal,.reveal-left,.reveal-right {
+        opacity:1;
+        transform:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <a href="#home" class="logo">
+            BUILD<span>CRAFT</span>
+            <small>CONSTRUCTION GROUP</small>
+        </a>
+
+        <button class="menu-btn" id="menuBtn"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        onclick="toggleMenu()">☰</button>
+
+        <nav id="navigation">
+            <a href="#home" onclick="closeMenu()">Home</a>
+            <a href="#services" onclick="closeMenu()">Services</a>
+            <a href="#about" onclick="closeMenu()">About</a>
+            <a href="#projects" onclick="closeMenu()">Projects</a>
+            <a href="#quote" class="nav-quote" onclick="closeMenu()">GET A QUOTE ↗</a>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+    <div class="hero-content">
+
+        <div class="hero-label">BUILDING YOUR FUTURE</div>
+
+        <h1>
+            We Build More Than Structures.
+            <span>We Build Trust.</span>
+        </h1>
+
+        <p>
+            Exceptional construction and property improvement solutions.
+            From the first foundation to the final finish, quality is built
+            into everything we do.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#quote" class="btn">START YOUR PROJECT ↗</a>
+            <a href="#projects" class="btn btn-outline">EXPLORE OUR WORK</a>
+        </div>
+
+        <div class="hero-note">
+            <strong>✦</strong>
+            BUILT WITH PURPOSE. DESIGNED TO LAST.
+        </div>
+
+    </div>
+</section>
+
+<!-- MOVING STRIP -->
+
+<div class="moving-strip">
+    <div class="strip-track">
+        <span>BUILDING CONSTRUCTION ✦</span>
+        <span>RENOVATIONS ✦</span>
+        <span>ROOFING ✦</span>
+        <span>PROPERTY IMPROVEMENT ✦</span>
+        <span>QUALITY WORKMANSHIP ✦</span>
+        <span>BUILDING CONSTRUCTION ✦</span>
+        <span>RENOVATIONS ✦</span>
+        <span>ROOFING ✦</span>
+        <span>PROPERTY IMPROVEMENT ✦</span>
+        <span>QUALITY WORKMANSHIP ✦</span>
+    </div>
+</div>
+
+<!-- STATS -->
+
+<div class="stats">
+    <div class="stat reveal">
+        <h2><span class="counter" data-target="10">0</span>+</h2>
+        <p>YEARS EXPERIENCE</p>
+    </div>
+
+    <div class="stat reveal">
+        <h2><span class="counter" data-target="150">0</span>+</h2>
+        <p>PROJECTS COMPLETED</p>
+    </div>
+
+    <div class="stat reveal">
+        <h2><span class="counter" data-target="100">0</span>%</h2>
+        <p>COMMITMENT</p>
+    </div>
+
+    <div class="stat reveal">
+        <h2>24/7</h2>
+        <p>CUSTOMER SUPPORT</p>
+    </div>
+</div>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="eyebrow">WHAT WE DO</div>
+            <h2>Our Construction Services</h2>
+            <p>
+                Professional solutions designed to turn your ideas
+                into lasting spaces.
+            </p>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card reveal">
+                <div class="service-photo">
+                    <img
+                    src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=85"
+                    alt="Building construction site"
+                    loading="lazy">
+                </div>
+                <div class="service-info">
+                    <div class="service-line"></div>
+                    <h3>Building Construction</h3>
+                    <p>From foundations to complete buildings, we bring construction visions to life.</p>
+                </div>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-photo">
+                    <img
+                    src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85"
+                    alt="Modern renovated home interior"
+                    loading="lazy">
+                </div>
+                <div class="service-info">
+                    <div class="service-line"></div>
+                    <h3>Renovations</h3>
+                    <p>Transform old spaces into beautiful, modern and functional environments.</p>
+                </div>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-photo">
+                    <img
+                    src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=900&q=85"
+                    alt="Professional painting work"
+                    loading="lazy">
+                </div>
+                <div class="service-info">
+                    <div class="service-line"></div>
+                    <h3>Professional Painting</h3>
+                    <p>Quality interior and exterior finishes that give your property a fresh look.</p>
+                </div>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-photo">
+                    <img
+                    src="https://images.unsplash.com/photo-1635424710928-2f7a7c7c4b18?auto=format&fit=crop&w=900&q=85"
+                    alt="Residential roofing construction"
+                    loading="lazy">
+                </div>
+                <div class="service-info">
+                    <div class="service-line"></div>
+                    <h3>Roofing Solutions</h3>
+                    <p>Roof installations, repairs and maintenance to protect your property.</p>
+                </div>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-photo">
+                    <img
+                    src="https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&w=900&q=85"
+                    alt="Professional outdoor paving and landscaping"
+                    loading="lazy">
+                </div>
+                <div class="service-info">
+                    <div class="service-line"></div>
+                    <h3>Paving</h3>
+                    <p>Beautiful paving for driveways, walkways, gardens and outdoor areas.</p>
+                </div>
+            </div>
+
+            <div class="service-card reveal">
+                <div class="service-photo">
+                    <img
+                    src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=85"
+                    alt="Property maintenance and construction workers"
+                    loading="lazy">
+                </div>
+                <div class="service-info">
+                    <div class="service-line"></div>
+                    <h3>Property Maintenance</h3>
+                    <p>Reliable repairs and maintenance for residential and commercial properties.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+    <div class="container about-grid">
+
+        <div class="about-image reveal-left">
+            <img
+            src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1100&q=90"
+            alt="Construction workers on a building site"
+            loading="lazy">
+        </div>
+
+        <div class="about-content reveal-right">
+            <div class="eyebrow">ABOUT OUR COMPANY</div>
+
+            <h2>Quality Construction. Lasting Results.</h2>
+
+            <p>
+                BuildCraft Construction is a demonstration company website
+                showcasing professional building and property improvement services.
+            </p>
+
+            <p>
+                Our approach is built around quality workmanship, attention
+                to detail and customer satisfaction.
+            </p>
+
+            <div class="about-points">
+                <div><span>✓</span> Quality workmanship</div>
+                <div><span>✓</span> Professional management</div>
+                <div><span>✓</span> Clear communication</div>
+                <div><span>✓</span> Customer-focused service</div>
+            </div>
+
+            <a href="#quote" class="btn">DISCUSS YOUR PROJECT ↗</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section class="projects" id="projects">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="eyebrow">OUR PORTFOLIO</div>
+            <h2>Featured Projects</h2>
+            <p>
+                Explore examples of the residential and architectural
+                work a construction company can showcase.
+            </p>
+        </div>
+
+        <div class="project-grid">
+
+            <div class="project-card reveal">
+                <div class="project-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1600585154340-be6161a56c0a?auto=format&fit=crop&w=900&q=85"
+                    alt="Modern residential home"
+                    loading="lazy">
+                    <span class="project-tag">RESIDENTIAL</span>
+                </div>
+                <div class="project-info">
+                    <h3>Modern Residential Home</h3>
+                    <p>Residential construction concept</p>
+                </div>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85"
+                    alt="Modern home interior"
+                    loading="lazy">
+                    <span class="project-tag">RENOVATION</span>
+                </div>
+                <div class="project-info">
+                    <h3>Modern Home Renovation</h3>
+                    <p>Interior improvement concept</p>
+                </div>
+            </div>
+
+            <div class="project-card reveal">
+                <div class="project-image">
+                    <img
+                    src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=85"
+                    alt="Luxury modern property"
+                    loading="lazy">
+                    <span class="project-tag">ARCHITECTURE</span>
+                </div>
+                <div class="project-info">
+                    <h3>Luxury Property Design</h3>
+                    <p>Architectural design inspiration</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="why-us">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="eyebrow">THE BUILDCRAFT DIFFERENCE</div>
+            <h2>Why Choose BuildCraft?</h2>
+            <p>
+                Every successful project starts with a clear plan
+                and a commitment to quality.
+            </p>
+        </div>
+
+        <div class="why-grid">
+
+            <div class="why-item reveal">
+                <div class="why-number">01</div>
+                <h3>Quality First</h3>
+                <p>Attention to detail and quality are at the heart of every project.</p>
+            </div>
+
+            <div class="why-item reveal">
+                <div class="why-number">02</div>
+                <h3>Reliable Service</h3>
+                <p>We value communication, accountability and keeping clients informed.</p>
+            </div>
+
+            <div class="why-item reveal">
+                <div class="why-number">03</div>
+                <h3>Customer Focus</h3>
+                <p>Your ideas and project goals matter throughout the process.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- QUOTE FORM -->
+
+<section class="quote" id="quote">
+    <div class="container">
+
+        <div class="section-heading reveal">
+            <div class="eyebrow">LET'S BUILD SOMETHING GREAT</div>
+            <h2>Request A Free Quote</h2>
+            <p>Tell us about your project and start the conversation.</p>
+        </div>
+
+        <div class="quote-container reveal">
+
+            <form id="quoteForm">
+
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" placeholder="Your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number *</label>
+                    <input type="tel" id="phone" placeholder="Your phone number" required>
+                </div>
+
+                <div class="form-group full">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="Your email address">
+                </div>
+
+                <div class="form-group full">
+                    <label for="service">Type Of Project *</label>
+                    <select id="service" required>
+                        <option value="">Select a project</option>
+                        <option>Building Construction</option>
+                        <option>Home Renovation</option>
+                        <option>Painting</option>
+                        <option>Roofing</option>
+                        <option>Paving</option>
+                        <option>Property Maintenance</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group full">
+                    <label for="location">Project Location *</label>
+                    <input type="text" id="location" placeholder="Where is the project located?" required>
+                </div>
+
+                <div class="form-group full">
+                    <label for="message">Describe Your Project *</label>
+                    <textarea id="message" placeholder="Tell us what you need..." required></textarea>
+                </div>
+
+                <div class="form-group full">
+                    <button type="submit" class="btn">
+                        SEND QUOTE REQUEST ON WHATSAPP ↗
+                    </button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact">
+    <div class="container">
+
+        <div class="eyebrow">YOUR NEXT PROJECT STARTS HERE</div>
+
+        <h2>Ready To Build Something Great?</h2>
+
+        <p>Let's discuss your next construction project.</p>
+        <p>Location: Johannesburg, South Africa</p>
+        <p class="contact-phone">Phone: 083 364 9739</p>
+        <p>Email: info@buildcraft-demo.co.za</p>
+
+        <a
+        href="https://wa.me/27833649739"
+        class="btn"
+        target="_blank"
+        rel="noopener">
+            CHAT WITH US ON WHATSAPP ↗
+        </a>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <div class="footer-logo">BUILD<span>CRAFT</span></div>
+    <p>Building Excellence. Creating Lasting Value.</p>
+    <p>© 2026 BuildCraft Construction. All Rights Reserved.</p>
+    <p>Website designed by Mtuze Web Solutions.</p>
+</footer>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a
+href="https://wa.me/27833649739"
+class="whatsapp-float"
+target="_blank"
+rel="noopener"
+aria-label="Chat with BuildCraft on WhatsApp">
+    WhatsApp ↗
+</a>
+
+<script>
+
+// WHATSAPP BUSINESS NUMBER
+// South African number converted to international format.
+
+const whatsappNumber = "27833649739";
+
+// MOBILE NAVIGATION
+
+function toggleMenu() {
+    const nav = document.getElementById("navigation");
+    const btn = document.getElementById("menuBtn");
+
+    nav.classList.toggle("active");
+
+    const isOpen = nav.classList.contains("active");
+
+    btn.textContent = isOpen ? "×" : "☰";
+    btn.setAttribute("aria-expanded", isOpen);
+}
+
+function closeMenu() {
+    const nav = document.getElementById("navigation");
+    const btn = document.getElementById("menuBtn");
+
+    nav.classList.remove("active");
+    btn.textContent = "☰";
+    btn.setAttribute("aria-expanded", "false");
+}
+
+// SCROLL REVEAL ANIMATIONS
+
+const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+            revealObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold:0.12
+});
+
+document.querySelectorAll(".reveal,.reveal-left,.reveal-right")
+.forEach(element => {
+    revealObserver.observe(element);
+});
+
+// ANIMATED STATISTICS
+
+const counters = document.querySelectorAll(".counter");
+
+const counterObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+
+        const counter = entry.target;
+        const target = Number(counter.dataset.target);
+        const duration = 1600;
+        const startTime = performance.now();
+
+        function updateCounter(now) {
+            const progress = Math.min((now-startTime)/duration,1);
+            const eased = 1-Math.pow(1-progress,3);
+
+            counter.textContent = Math.floor(eased*target);
+
+            if (progress < 1) {
+                requestAnimationFrame(updateCounter);
+            } else {
+                counter.textContent = target;
+            }
+        }
+
+        requestAnimationFrame(updateCounter);
+        counterObserver.unobserve(counter);
+    });
+}, {
+    threshold:0.5
+});
+
+counters.forEach(counter => counterObserver.observe(counter));
+
+// WHATSAPP QUOTE FORM
+
+document.getElementById("quoteForm").addEventListener("submit",function(e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const service = document.getElementById("service").value;
+    const location = document.getElementById("location").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    const quoteMessage =
+        "Hello BuildCraft Construction! I would like to request a quote.\n\n" +
+        "Name: " + name + "\n" +
+        "Phone: " + phone + "\n" +
+        "Email: " + (email || "Not provided") + "\n" +
+        "Project: " + service + "\n" +
+        "Location: " + location + "\n" +
+        "Project Details: " + message;
+
+    const whatsappURL =
+        "https://wa.me/" + whatsappNumber +
+        "?text=" + encodeURIComponent(quoteMessage);
+
+    window.open(whatsappURL,"_blank");
+});
+
+</script>
+
+</body>
+</html>
+
